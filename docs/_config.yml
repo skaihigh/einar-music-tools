@@ -1,0 +1,65 @@
+# Jekyll Configuration for GitHub Pages
+
+# Site settings
+title: MIDI CC Mapping Library
+description: Comprehensive MIDI Control Change mappings for electronic music synthesizers
+author: Einar Music Tools
+email: skaihigh@users.noreply.github.com
+
+# Repository
+repository: skaihigh/einar-music-tools
+github_username: skaihigh
+
+# Build settings
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .sass-cache
+  - .jekyll-cache
+
+# Collections
+collections:
+  devices:
+    output: true
+    permalink: /:collection/:name
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "devices"
+    values:
+      layout: "device"
+
+# Social links
+social:
+  links:
+    - https://github.com/skaihigh/einar-music-tools
+
+# SEO
+tagline: "MIDI CC mappings for synthesizers"
+keywords: "MIDI, Control Change, CC, synthesizer, Elektron, Sequential, music production, hardware, DAW"
+
+# URL settings (GitHub Pages will set this automatically)
+# url: "https://skaihigh.github.io"
+# baseurl: "/einar-music-tools"
