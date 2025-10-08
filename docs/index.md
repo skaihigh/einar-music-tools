@@ -13,46 +13,32 @@ A comprehensive collection of MIDI Control Change (CC) mapping files for electro
 
 ### Elektron
 
-<div class="device-grid">
-
 #### Analog Heat
-**Type:** Analog Distortion/Effects Processor
-**Parameters:** 40 CC mappings
-[📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Heat.csv) | [📋 Features](analog-heat)
-
----
+- **Type:** Analog Distortion/Effects Processor
+- **Parameters:** 40 CC mappings
+- [📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Heat.csv) | [📋 Features](analog-heat)
 
 #### Digitone
-**Type:** 8-Voice FM Synthesizer
-**Parameters:** 70 CC mappings
-[📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Digitone.csv) | [📋 Features](digitone)
-
----
+- **Type:** 8-Voice FM Synthesizer
+- **Parameters:** 70 CC mappings
+- [📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Digitone.csv) | [📋 Features](digitone)
 
 #### Analog Rytm MKII
-**Type:** Analog Drum Machine
-**Parameters:** 99 CC mappings
-[📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Rytm-MKII.csv) | [📋 Features](analog-rytm-mkii)
-
----
+- **Type:** Analog Drum Machine
+- **Parameters:** 99 CC mappings
+- [📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Rytm-MKII.csv) | [📋 Features](analog-rytm-mkii)
 
 #### Analog Four MKII
-**Type:** 4-Voice Analog Synthesizer
-**Parameters:** 72 CC mappings
-[📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Four-MKII.csv) | [📋 Features](analog-four-mkii)
-
-</div>
+- **Type:** 4-Voice Analog Synthesizer
+- **Parameters:** 72 CC mappings
+- [📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Elektron-Analog-Four-MKII.csv) | [📋 Features](analog-four-mkii)
 
 ### Sequential
 
-<div class="device-grid">
-
 #### Pro-2
-**Type:** Monophonic Analog Synthesizer
-**Parameters:** 106 CC mappings
-[📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Sequential-Pro-2.csv) | [📋 Features](pro-2)
-
-</div>
+- **Type:** Monophonic Analog Synthesizer
+- **Parameters:** 106 CC mappings
+- [📄 CSV File](https://github.com/skaihigh/einar-music-tools/blob/main/data/cc-mappings/Sequential-Pro-2.csv) | [📋 Features](pro-2)
 
 ---
 
