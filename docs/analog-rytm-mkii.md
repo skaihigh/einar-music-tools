@@ -10,6 +10,9 @@ title: Elektron Analog Rytm MKII
 ---
 
 ## Device Overview
+
+> *"99 parameters of rhythmic annihilation. The drum machine that summons demons."*
+
 The Elektron Analog Rytm MKII is a premium analog drum machine with sample playback, 8 tracks, comprehensive synthesis controls, Euclidean sequencer, and professional effects processing.
 
 **Total Parameters:** 99 CC mappings

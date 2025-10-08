@@ -10,6 +10,9 @@ title: Elektron Analog Heat
 ---
 
 ## Device Overview
+
+> *"Eight circuits of pure analog destruction. Choose your poison wisely."*
+
 The Elektron Analog Heat is a professional analog distortion and effects processor with multiple distortion circuits and comprehensive modulation capabilities.
 
 **Total Parameters:** 40 CC mappings

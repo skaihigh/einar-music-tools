@@ -10,6 +10,9 @@ title: Elektron Digitone
 ---
 
 ## Device Overview
+
+> *"Digital FM synthesis from the depths. 8 voices crying in perfect algorithmic harmony."*
+
 The Elektron Digitone is a compact 8-voice digital FM synthesizer with 4 tracks, featuring advanced FM synthesis, dual LFOs, comprehensive envelopes, and built-in effects.
 
 **Total Parameters:** 70 CC mappings

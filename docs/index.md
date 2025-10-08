@@ -13,6 +13,8 @@ A comprehensive collection of MIDI Control Change (CC) mapping files for electro
 
 ## Supported Synthesizers
 
+> *"Choose your weapon. Master its language. Unleash the darkness."*
+
 ### Elektron
 
 #### Analog Heat
@@ -46,6 +48,8 @@ A comprehensive collection of MIDI Control Change (CC) mapping files for electro
 
 ## Quick Start
 
+> *"The path to sonic destruction begins with a single CSV."*
+
 ### CSV File Format
 
 Each CSV file follows this standardized structure:
@@ -75,11 +79,13 @@ manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,c
 
 ## Features
 
-✅ **Standardized Format** - Consistent CSV structure across all devices
-✅ **NRPN Support** - Full Non-Registered Parameter Number implementation
-✅ **Detailed Documentation** - Parameter descriptions and feature lists
-✅ **Organized by Section** - Logical grouping (Oscillators, Filters, LFO, etc.)
-✅ **Open Source** - Free to use for the music production community
+> *"In the darkness, precision is everything. One wrong CC value and your soul gets lost in the mix."*
+
+✅ **Standardized Format** - Because chaos should be organized
+✅ **NRPN Support** - Deep control for deep sounds
+✅ **Detailed Documentation** - Know thy weapon
+✅ **Organized by Section** - Navigate the abyss with purpose
+✅ **Open Source** - Sharing the darkness with the underground
 
 ---
 
@@ -93,12 +99,14 @@ manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,c
 
 ## Contributing
 
+> *"The underground grows stronger when we share our knowledge. Add your weapon to the arsenal."*
+
 Want to add your synthesizer to the library? Contributions are welcome!
 
-1. Extract MIDI CC information from the manual
-2. Create CSV file following the standard format
-3. Add feature documentation
-4. Submit a pull request
+1. Extract MIDI CC information from the manual (read the ancient texts)
+2. Create CSV file following the standard format (maintain the ritual)
+3. Add feature documentation (document the incantations)
+4. Submit a pull request (join the coven)
 
 ---
 
