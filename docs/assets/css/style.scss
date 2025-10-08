@@ -1,0 +1,293 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Dark Metal/Techno Theme for Einar Music Tools */
+
+:root {
+  --dark-bg: #0a0a0a;
+  --darker-bg: #050505;
+  --metal-red: #8b0000;
+  --techno-cyan: #00ffcc;
+  --steel-gray: #2a2a2a;
+  --light-gray: #888888;
+  --electric-blue: #0066ff;
+  --blood-red: #cc0000;
+}
+
+/* Main Background - Deep Dark */
+body {
+  background: linear-gradient(135deg, #000000 0%, #1a0000 100%);
+  color: #cccccc;
+  font-family: 'Courier New', 'Consolas', monospace;
+}
+
+/* Header - Dark with subtle red glow */
+.page-header {
+  background: linear-gradient(120deg, #0a0a0a 0%, #1a0000 50%, #0a0a0a 100%);
+  border-bottom: 2px solid var(--metal-red);
+  box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+}
+
+.project-name {
+  color: #ffffff;
+  text-shadow: 0 0 20px rgba(0, 255, 204, 0.5),
+               0 0 40px rgba(139, 0, 0, 0.3);
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.project-tagline {
+  color: var(--techno-cyan);
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.6);
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/* Main Content */
+.main-content {
+  background: rgba(10, 10, 10, 0.95);
+  border: 1px solid var(--steel-gray);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8),
+              inset 0 0 100px rgba(139, 0, 0, 0.05);
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--steel-gray);
+  padding-bottom: 0.5rem;
+}
+
+h1 {
+  text-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+  border-bottom: 2px solid var(--metal-red);
+}
+
+h2 {
+  color: var(--techno-cyan);
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.3);
+}
+
+h3 {
+  color: #ff3333;
+  text-shadow: 0 0 8px rgba(255, 51, 51, 0.3);
+}
+
+h4 {
+  color: #cccccc;
+  border-bottom: 1px solid var(--steel-gray);
+}
+
+/* Links - Electric Blue with Techno Cyan Glow */
+a {
+  color: var(--electric-blue);
+  text-decoration: none;
+  text-shadow: 0 0 5px rgba(0, 102, 255, 0.3);
+  transition: all 0.3s ease;
+  border-bottom: 1px solid transparent;
+}
+
+a:hover {
+  color: var(--techno-cyan);
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.8);
+  border-bottom: 1px solid var(--techno-cyan);
+}
+
+/* Buttons */
+.btn {
+  background: linear-gradient(135deg, var(--steel-gray) 0%, #1a1a1a 100%);
+  border: 2px solid var(--metal-red);
+  color: var(--techno-cyan);
+  text-shadow: 0 0 8px rgba(0, 255, 204, 0.5);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, var(--metal-red) 0%, #660000 100%);
+  border-color: var(--techno-cyan);
+  color: #ffffff;
+  box-shadow: 0 0 20px rgba(139, 0, 0, 0.8),
+              0 0 30px rgba(0, 255, 204, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Code Blocks - Dark Terminal Style */
+code {
+  background: #000000;
+  border: 1px solid var(--steel-gray);
+  color: var(--techno-cyan);
+  padding: 2px 6px;
+  font-family: 'Courier New', monospace;
+}
+
+pre {
+  background: #000000;
+  border: 2px solid var(--steel-gray);
+  box-shadow: inset 0 0 20px rgba(139, 0, 0, 0.2);
+}
+
+pre code {
+  color: #00ff00;
+  text-shadow: 0 0 2px rgba(0, 255, 0, 0.5);
+}
+
+/* Horizontal Rules - Metal Divider */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    var(--metal-red) 20%,
+    var(--techno-cyan) 50%,
+    var(--metal-red) 80%,
+    transparent 100%);
+  margin: 2rem 0;
+  box-shadow: 0 0 10px rgba(139, 0, 0, 0.5);
+}
+
+/* Lists - Bullet Point Styling */
+ul li::marker {
+  color: var(--metal-red);
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid var(--metal-red);
+  background: rgba(139, 0, 0, 0.05);
+  color: #bbbbbb;
+  padding: 1rem;
+  margin: 1rem 0;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Tables */
+table {
+  border: 2px solid var(--steel-gray);
+  background: #000000;
+}
+
+th {
+  background: linear-gradient(135deg, var(--metal-red) 0%, #660000 100%);
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid #000000;
+}
+
+td {
+  border: 1px solid var(--steel-gray);
+  color: #cccccc;
+}
+
+tr:hover {
+  background: rgba(139, 0, 0, 0.1);
+}
+
+/* Checkmarks - Electric */
+.main-content :checked + label::before {
+  background: var(--techno-cyan);
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.8);
+}
+
+/* Footer */
+.footer {
+  border-top: 2px solid var(--metal-red);
+  background: rgba(0, 0, 0, 0.8);
+  color: var(--light-gray);
+  padding: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+  box-shadow: 0 -4px 20px rgba(139, 0, 0, 0.3);
+}
+
+.footer strong {
+  color: var(--techno-cyan);
+  text-shadow: 0 0 8px rgba(0, 255, 204, 0.5);
+}
+
+/* Device Grid Styling */
+h4 + ul {
+  background: rgba(0, 0, 0, 0.5);
+  border-left: 3px solid var(--metal-red);
+  padding: 1rem;
+  margin: 1rem 0 2rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+h4 + ul:hover {
+  border-left-color: var(--techno-cyan);
+  box-shadow: 0 4px 20px rgba(0, 255, 204, 0.2),
+              0 0 30px rgba(139, 0, 0, 0.3);
+  transform: translateX(5px);
+}
+
+/* Strong/Bold Text */
+strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Selection */
+::selection {
+  background: var(--metal-red);
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+}
+
+/* Scrollbar - Dark Theme */
+::-webkit-scrollbar {
+  width: 12px;
+  background: #000000;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+  border-left: 1px solid var(--steel-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--metal-red) 0%, #660000 100%);
+  border: 1px solid #000000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--techno-cyan) 0%, var(--electric-blue) 100%);
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.8);
+}
+
+/* Emoji Enhancement */
+.main-content {
+  font-feature-settings: "liga" 1;
+}
+
+/* Print-friendly (keep dark for the vibe) */
+@media print {
+  body {
+    background: #0a0a0a;
+  }
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .project-name {
+    font-size: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}

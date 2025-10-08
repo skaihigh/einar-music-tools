@@ -1,8 +1,8 @@
 # Jekyll Configuration for GitHub Pages
 
 # Site settings
-title: MIDI CC Mapping Library
-description: Comprehensive MIDI Control Change mappings for electronic music synthesizers
+title: EINAR MUSIC TOOLS
+description: Dark MIDI Control Change mappings for synthesizers | Metal • Techno • Hardware
 author: Einar Music Tools
 email: skaihigh@users.noreply.github.com
 
@@ -57,8 +57,8 @@ social:
     - https://github.com/skaihigh/einar-music-tools
 
 # SEO
-tagline: "MIDI CC mappings for synthesizers"
-keywords: "MIDI, Control Change, CC, synthesizer, Elektron, Sequential, music production, hardware, DAW"
+tagline: "Dark MIDI mappings for the underground"
+keywords: "MIDI, Control Change, CC, synthesizer, Elektron, Sequential, metal, techno, dark, music production, hardware, DAW, industrial"
 
 # URL settings (GitHub Pages will set this automatically)
 # url: "https://skaihigh.github.io"

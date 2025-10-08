@@ -3,9 +3,11 @@ layout: default
 title: Home
 ---
 
-# MIDI CC Mapping Library
+# MIDI CC MAPPING LIBRARY
 
-A comprehensive collection of MIDI Control Change (CC) mapping files for electronic music synthesizers and hardware. Standardized CSV files with complete MIDI implementation details.
+**Dark. Precise. Underground.**
+
+A comprehensive collection of MIDI Control Change (CC) mapping files for electronic music synthesizers and hardware. Built for producers who live in the shadows of metal and techno.
 
 ---
 
@@ -116,7 +118,10 @@ Learn MIDI implementation details and understand synthesizer architecture.
 
 ---
 
+---
+
 <div class="footer">
-  <p><strong>Einar Music Tools</strong> | Making hardware integration easier for electronic music producers</p>
-  <p><a href="https://github.com/skaihigh/einar-music-tools">View on GitHub</a></p>
+  <p><strong>EINAR MUSIC TOOLS</strong></p>
+  <p>Forged in darkness. Built for precision. Made for the underground.</p>
+  <p><a href="https://github.com/skaihigh/einar-music-tools">⚡ View on GitHub ⚡</a></p>
 </div>
