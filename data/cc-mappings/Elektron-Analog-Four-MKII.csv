@@ -1,0 +1,73 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,nrpn_msb,nrpn_lsb
+Elektron,Analog Four MKII,Modulation,Modwheel,Modulation wheel control,1,33,0,127,,
+Elektron,Analog Four MKII,Modulation,Breath Controller,Breath controller input,2,34,0,127,,
+Elektron,Analog Four MKII,Performance,Performance Parameter A,Performance control parameter A,3,,0,127,0,0
+Elektron,Analog Four MKII,Performance,Performance Parameter B,Performance control parameter B,4,,0,127,0,1
+Elektron,Analog Four MKII,OSC Common,Slide Time,Portamento/slide time,5,,0,127,1,34
+Elektron,Analog Four MKII,Amp,Volume,Amplifier volume level,7,,0,127,1,59
+Elektron,Analog Four MKII,Performance,Performance Parameter C,Performance control parameter C,8,,0,127,0,2
+Elektron,Analog Four MKII,Performance,Performance Parameter D,Performance control parameter D,9,,0,127,0,3
+Elektron,Analog Four MKII,Amp,Pan,Stereo pan position,10,,0,127,1,58
+Elektron,Analog Four MKII,Performance,Performance Parameter E,Performance control parameter E,11,,0,127,0,4
+Elektron,Analog Four MKII,OSC 1,Pitch,Oscillator 1 pitch control,16,48,0,127,1,0
+Elektron,Analog Four MKII,OSC 2,Pitch,Oscillator 2 pitch control,17,49,0,127,1,20
+Elektron,Analog Four MKII,Filter,Filter1 Frequency,Filter 1 cutoff frequency,18,50,0,127,1,40
+Elektron,Analog Four MKII,Filter,Filter2 Frequency,Filter 2 cutoff frequency,19,51,0,127,1,45
+Elektron,Analog Four MKII,ENVF,EnvF Depth A,Filter envelope depth to destination A,20,52,0,127,1,67
+Elektron,Analog Four MKII,ENVF,EnvF Depth B,Filter envelope depth to destination B,21,53,0,127,1,69
+Elektron,Analog Four MKII,ENV2,Env2 Depth A,Envelope 2 depth to destination A,22,54,0,127,1,77
+Elektron,Analog Four MKII,ENV2,Env2 Depth B,Envelope 2 depth to destination B,23,55,0,127,1,79
+Elektron,Analog Four MKII,LFO1,LFO1 Depth A,LFO 1 depth to destination A,24,56,0,127,1,87
+Elektron,Analog Four MKII,LFO1,LFO1 Depth B,LFO 1 depth to destination B,25,57,0,127,1,89
+Elektron,Analog Four MKII,LFO2,LFO2 Depth A,LFO 2 depth to destination A,26,58,0,127,1,97
+Elektron,Analog Four MKII,LFO2,LFO2 Depth B,LFO 2 depth to destination B,27,59,0,127,1,99
+Elektron,Analog Four MKII,Performance,Performance Parameter F,Performance control parameter F,64,,0,127,0,5
+Elektron,Analog Four MKII,Performance,Performance Parameter G,Performance control parameter G,65,,0,127,0,6
+Elektron,Analog Four MKII,Performance,Performance Parameter H,Performance control parameter H,66,,0,127,0,7
+Elektron,Analog Four MKII,Performance,Performance Parameter I,Performance control parameter I,67,,0,127,0,8
+Elektron,Analog Four MKII,Performance,Performance Parameter J,Performance control parameter J,68,,0,127,0,9
+Elektron,Analog Four MKII,OSC 1,Level,Oscillator 1 output level,69,,0,127,1,4
+Elektron,Analog Four MKII,OSC 1,Waveform,Oscillator 1 waveform selection,70,,0,127,1,5
+Elektron,Analog Four MKII,OSC 1,Sub Oscillator,Oscillator 1 sub oscillator level,71,,0,127,1,6
+Elektron,Analog Four MKII,OSC 1,Pulsewidth,Oscillator 1 pulse width,72,,0,127,1,7
+Elektron,Analog Four MKII,OSC 1,PWM Speed,Oscillator 1 pulse width modulation speed,73,,0,127,1,8
+Elektron,Analog Four MKII,OSC 1,PWM Depth,Oscillator 1 pulse width modulation depth,74,,0,127,1,9
+Elektron,Analog Four MKII,Noise,Noise S&H,Noise sample and hold rate,75,,0,127,1,10
+Elektron,Analog Four MKII,Noise,Noise Fade,Noise fade time,76,,0,127,1,12
+Elektron,Analog Four MKII,Noise,Noise Level,Noise output level,77,,0,127,1,14
+Elektron,Analog Four MKII,OSC 2,Level,Oscillator 2 output level,78,,0,127,1,24
+Elektron,Analog Four MKII,OSC 2,Waveform,Oscillator 2 waveform selection,79,,0,127,1,25
+Elektron,Analog Four MKII,OSC 2,Sub Oscillator,Oscillator 2 sub oscillator level,80,,0,127,1,26
+Elektron,Analog Four MKII,OSC 2,Pulsewidth,Oscillator 2 pulse width,81,,0,127,1,27
+Elektron,Analog Four MKII,OSC 2,PWM Speed,Oscillator 2 pulse width modulation speed,82,,0,127,1,28
+Elektron,Analog Four MKII,OSC 2,PWM Depth,Oscillator 2 pulse width modulation depth,83,,0,127,1,29
+Elektron,Analog Four MKII,OSC Common,Sync Amount,Oscillator sync amount,84,,0,127,1,32
+Elektron,Analog Four MKII,OSC Common,Bend Amount,Pitch bend amount,85,,0,127,1,33
+Elektron,Analog Four MKII,Filter,Filter Overdrive,Filter overdrive/saturation,86,,0,127,1,42
+Elektron,Analog Four MKII,OSC Common,Vibrato Speed,Vibrato LFO speed,87,,0,127,1,38
+Elektron,Analog Four MKII,OSC Common,Vibrato Depth,Vibrato LFO depth,88,,0,127,1,39
+Elektron,Analog Four MKII,Filter,Filter1 Resonance,Filter 1 resonance/Q factor,89,,0,127,1,41
+Elektron,Analog Four MKII,Filter,Filter2 Resonance,Filter 2 resonance/Q factor,90,,0,127,1,46
+Elektron,Analog Four MKII,Amp,Chorus Send Level,Send level to chorus effect,91,,0,127,1,55
+Elektron,Analog Four MKII,Amp,Delay Send Level,Send level to delay effect,92,,0,127,1,56
+Elektron,Analog Four MKII,Amp,Reverb Send Level,Send level to reverb effect,93,,0,127,1,57
+Elektron,Analog Four MKII,Track,Mute,Track mute on/off,94,,0,127,1,101
+Elektron,Analog Four MKII,Track,Track Level,Individual track level control,95,,0,127,1,100
+Elektron,Analog Four MKII,Filter,Filter1 Envelope Amount,Filter 1 envelope modulation amount,102,,0,127,1,44
+Elektron,Analog Four MKII,Filter,Filter2 Envelope Amount,Filter 2 envelope modulation amount,103,,0,127,1,49
+Elektron,Analog Four MKII,Amp,EnvA Attack Time,Amp envelope attack time,104,,0,127,1,50
+Elektron,Analog Four MKII,Amp,EnvA Decay Time,Amp envelope decay time,105,,0,127,1,51
+Elektron,Analog Four MKII,Amp,EnvA Sustain Level,Amp envelope sustain level,106,,0,127,1,52
+Elektron,Analog Four MKII,Amp,EnvA Release Time,Amp envelope release time,107,,0,127,1,53
+Elektron,Analog Four MKII,ENVF,EnvF Attack Time,Filter envelope attack time,108,,0,127,1,60
+Elektron,Analog Four MKII,ENVF,EnvF Decay Time,Filter envelope decay time,109,,0,127,1,61
+Elektron,Analog Four MKII,ENVF,EnvF Sustain Level,Filter envelope sustain level,110,,0,127,1,62
+Elektron,Analog Four MKII,ENVF,EnvF Release Time,Filter envelope release time,111,,0,127,1,63
+Elektron,Analog Four MKII,ENV2,Env2 Attack Time,Envelope 2 attack time,112,,0,127,1,70
+Elektron,Analog Four MKII,ENV2,Env2 Decay Time,Envelope 2 decay time,113,,0,127,1,71
+Elektron,Analog Four MKII,ENV2,Env2 Sustain Level,Envelope 2 sustain level,114,,0,127,1,72
+Elektron,Analog Four MKII,ENV2,Env2 Release Time,Envelope 2 release time,115,,0,127,1,73
+Elektron,Analog Four MKII,LFO1,LFO1 Speed,LFO 1 speed/rate,116,,0,127,1,80
+Elektron,Analog Four MKII,LFO1,LFO1 Speed Multiplier,LFO 1 speed multiplier,117,,0,127,1,81
+Elektron,Analog Four MKII,LFO2,LFO2 Speed,LFO 2 speed/rate,118,,0,127,1,90
+Elektron,Analog Four MKII,LFO2,LFO2 Speed Multiplier,LFO 2 speed multiplier,119,,0,127,1,91

@@ -1,0 +1,100 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,nrpn_msb,nrpn_lsb
+Elektron,Analog Rytm MKII,Trig,Note,MIDI note number,3,,0,127,3,0
+Elektron,Analog Rytm MKII,Trig,Velocity,Note velocity value,4,,0,127,3,1
+Elektron,Analog Rytm MKII,Trig,Length,Trig length/duration,5,,0,127,3,2
+Elektron,Analog Rytm MKII,Trig,Synth Trig,Synth trigger mode,11,,0,127,3,3
+Elektron,Analog Rytm MKII,Trig,Sample Trig,Sample trigger mode,12,,0,127,3,4
+Elektron,Analog Rytm MKII,Trig,ENV Trig,Envelope trigger mode,13,,0,127,3,5
+Elektron,Analog Rytm MKII,Trig,LFO Trig,LFO trigger mode,14,,0,127,3,6
+Elektron,Analog Rytm MKII,Amp,Volume,Amplifier volume level,7,,0,127,1,31
+Elektron,Analog Rytm MKII,Amp,Pan,Stereo pan position,10,,0,127,1,30
+Elektron,Analog Rytm MKII,Kit,Track Machine Type,Machine/sound type selection,15,,0,127,1,103
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 1,Synthesizer parameter 1 (machine-dependent),16,,0,127,1,0
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 2,Synthesizer parameter 2 (machine-dependent),17,,0,127,1,1
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 3,Synthesizer parameter 3 (machine-dependent),18,,0,127,1,2
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 4,Synthesizer parameter 4 (machine-dependent),19,,0,127,1,3
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 5,Synthesizer parameter 5 (machine-dependent),20,,0,127,1,4
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 6,Synthesizer parameter 6 (machine-dependent),21,,0,127,1,5
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 7,Synthesizer parameter 7 (machine-dependent),22,,0,127,1,6
+Elektron,Analog Rytm MKII,Synth,Synth Parameter 8,Synthesizer parameter 8 (machine-dependent),23,,0,127,1,7
+Elektron,Analog Rytm MKII,Sample,Sample Tune,Sample pitch tuning,24,,0,127,1,8
+Elektron,Analog Rytm MKII,Sample,Sample Fine Tune,Sample fine pitch tuning,25,,0,127,1,9
+Elektron,Analog Rytm MKII,Sample,Sample Bit Reduction,Sample bit reduction/degradation,26,,0,127,1,10
+Elektron,Analog Rytm MKII,Sample,Sample Slot,Sample slot selection,27,,0,127,1,11
+Elektron,Analog Rytm MKII,Sample,Sample Start,Sample start point,28,,0,127,1,12
+Elektron,Analog Rytm MKII,Sample,Sample End,Sample end point,29,,0,127,1,13
+Elektron,Analog Rytm MKII,Sample,Sample Loop,Sample loop on/off,30,,0,127,1,14
+Elektron,Analog Rytm MKII,Sample,Sample Level,Sample playback level,31,,0,127,1,15
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 1,Performance control parameter 1,35,,0,127,0,0
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 2,Performance control parameter 2,36,,0,127,0,1
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 3,Performance control parameter 3,37,,0,127,0,2
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 4,Performance control parameter 4,39,,0,127,0,3
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 5,Performance control parameter 5,40,,0,127,0,4
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 6,Performance control parameter 6,41,,0,127,0,5
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 7,Performance control parameter 7,42,,0,127,0,6
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 8,Performance control parameter 8,43,,0,127,0,7
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 9,Performance control parameter 9,44,,0,127,0,8
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 10,Performance control parameter 10,45,,0,127,0,9
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 11,Performance control parameter 11,46,,0,127,0,10
+Elektron,Analog Rytm MKII,Performance,Performance Parameter 12,Performance control parameter 12,47,,0,127,0,11
+Elektron,Analog Rytm MKII,Filter,Filter Attack Time,Filter envelope attack time,70,,0,127,1,16
+Elektron,Analog Rytm MKII,Filter,Filter Decay Time,Filter envelope decay time,71,,0,127,1,17
+Elektron,Analog Rytm MKII,Filter,Filter Sustain Level,Filter envelope sustain level,72,,0,127,1,18
+Elektron,Analog Rytm MKII,Filter,Filter Release Time,Filter envelope release time,73,,0,127,1,19
+Elektron,Analog Rytm MKII,Filter,Filter Frequency,Filter cutoff frequency,74,,0,127,1,20
+Elektron,Analog Rytm MKII,Filter,Filter Resonance,Filter resonance/Q factor,75,,0,127,1,21
+Elektron,Analog Rytm MKII,Filter,Filter Mode,Filter mode/type selection,76,,0,127,1,22
+Elektron,Analog Rytm MKII,Filter,Filter Env Depth,Filter envelope modulation depth,77,,0,127,1,23
+Elektron,Analog Rytm MKII,Amp,Amp Attack Time,Amplifier envelope attack time,78,,0,127,1,24
+Elektron,Analog Rytm MKII,Amp,Amp Hold Time,Amplifier envelope hold time,79,,0,127,1,25
+Elektron,Analog Rytm MKII,Amp,Amp Decay Time,Amplifier envelope decay time,80,,0,127,1,26
+Elektron,Analog Rytm MKII,Amp,Amp Overdrive,Amplifier overdrive/distortion,81,,0,127,1,27
+Elektron,Analog Rytm MKII,Amp,Amp Delay Send,Send level to delay effect,82,,0,127,1,28
+Elektron,Analog Rytm MKII,Amp,Amp Reverb Send,Send level to reverb effect,83,,0,127,1,29
+Elektron,Analog Rytm MKII,Euclidean,Pulse Generator 1,Euclidean pulse generator 1,86,,0,127,3,8
+Elektron,Analog Rytm MKII,Euclidean,Pulse Generator 2,Euclidean pulse generator 2,87,,0,127,3,9
+Elektron,Analog Rytm MKII,Euclidean,Boolean Operator,Euclidean boolean operator,88,,0,127,3,10
+Elektron,Analog Rytm MKII,Euclidean,Rotation Generator 1,Euclidean rotation generator 1,89,,0,127,3,11
+Elektron,Analog Rytm MKII,Euclidean,Rotation Generator 2,Euclidean rotation generator 2,90,,0,127,3,12
+Elektron,Analog Rytm MKII,Euclidean,Track Rotation,Euclidean track rotation,91,,0,127,3,13
+Elektron,Analog Rytm MKII,Kit,Active Scene,Active scene selection,92,,0,127,1,104
+Elektron,Analog Rytm MKII,Kit,Track Solo,Track solo on/off (sequencer mute),93,,0,127,1,102
+Elektron,Analog Rytm MKII,Kit,Track Mute,Track mute on/off (sequencer mute),94,,0,127,1,101
+Elektron,Analog Rytm MKII,Kit,Track Level,Individual track level control,95,,0,127,1,100
+Elektron,Analog Rytm MKII,LFO,LFO Speed,LFO speed/rate,102,,0,127,1,32
+Elektron,Analog Rytm MKII,LFO,LFO Multiplier,LFO speed multiplier,103,,0,127,1,33
+Elektron,Analog Rytm MKII,LFO,LFO Fade In/Out,LFO fade in/out time,104,,0,127,1,34
+Elektron,Analog Rytm MKII,LFO,LFO Destination,LFO modulation destination,105,,0,127,1,35
+Elektron,Analog Rytm MKII,LFO,LFO Waveform,LFO waveform selection,106,,0,127,1,36
+Elektron,Analog Rytm MKII,LFO,LFO Start Phase,LFO starting phase position,107,,0,127,1,37
+Elektron,Analog Rytm MKII,LFO,LFO Trig Mode,LFO trigger mode,108,,0,127,1,38
+Elektron,Analog Rytm MKII,LFO,LFO Depth,LFO modulation depth (high-resolution),109,118,0,127,1,39
+Elektron,Analog Rytm MKII,Euclidean,Euclidean On/Off,Euclidean sequencer on/off,117,,0,127,3,14
+Elektron,Analog Rytm MKII,FX Delay,Delay Time,Delay time parameter,16,,0,127,2,0
+Elektron,Analog Rytm MKII,FX Delay,Delay Pingpong,Delay pingpong mode on/off,17,,0,127,2,1
+Elektron,Analog Rytm MKII,FX Delay,Delay Stereo Width,Delay stereo width control,18,,0,127,2,2
+Elektron,Analog Rytm MKII,FX Delay,Delay Feedback,Delay feedback amount,19,,0,127,2,3
+Elektron,Analog Rytm MKII,FX Delay,Delay Highpass Filter,Delay highpass filter cutoff,20,,0,127,2,4
+Elektron,Analog Rytm MKII,FX Delay,Delay Lowpass Filter,Delay lowpass filter cutoff,21,,0,127,2,5
+Elektron,Analog Rytm MKII,FX Delay,Delay Reverb Send,Delay send to reverb,22,,0,127,2,6
+Elektron,Analog Rytm MKII,FX Delay,Delay Mix Volume,Delay wet/dry mix volume,23,,0,127,2,7
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Predelay,Reverb pre-delay time,24,,0,127,2,8
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Decay Time,Reverb decay/tail time,25,,0,127,2,9
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Shelving Freq,Reverb shelving EQ frequency,26,,0,127,2,10
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Shelving Gain,Reverb shelving EQ gain,27,,0,127,2,11
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Highpass Filter,Reverb highpass filter cutoff,28,,0,127,2,12
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Lowpass Filter,Reverb lowpass filter cutoff,29,,0,127,2,13
+Elektron,Analog Rytm MKII,FX Reverb,Reverb Mix Volume,Reverb wet/dry mix volume,31,,0,127,2,15
+Elektron,Analog Rytm MKII,FX Distortion,Dist Amount,Distortion amount/drive,70,,0,127,2,16
+Elektron,Analog Rytm MKII,FX Distortion,Dist Symmetry,Distortion symmetry control,71,,0,127,2,17
+Elektron,Analog Rytm MKII,FX Distortion,Delay Overdrive,Delay overdrive amount,72,,0,127,2,18
+Elektron,Analog Rytm MKII,FX Distortion,Delay Dist/Comp Routing,Delay distortion/compressor routing (pre/post),76,,0,127,2,22
+Elektron,Analog Rytm MKII,FX Distortion,Reverb Dist/Comp Routing,Reverb distortion/compressor routing (pre/post),77,,0,127,2,23
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Threshold,Compressor threshold level,78,,0,127,2,24
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Attack Time,Compressor attack time,79,,0,127,2,25
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Release Time,Compressor release time,80,,0,127,2,26
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Makeup Gain,Compressor makeup gain,81,,0,127,2,27
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Ratio,Compressor ratio setting,82,,0,127,2,28
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Sidechain EQ,Compressor sidechain EQ,83,,0,127,2,29
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Dry/Wet Mix,Compressor dry/wet mix,84,,0,127,2,30
+Elektron,Analog Rytm MKII,FX Compressor,Compressor Output Volume,Compressor output volume,85,,0,127,2,31

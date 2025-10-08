@@ -1,0 +1,71 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,nrpn_msb,nrpn_lsb
+Elektron,Digitone,Trig,Root,Note root/pitch setting,3,,0,127,3,0
+Elektron,Digitone,Trig,Velocity,Note velocity value,4,,0,127,3,1
+Elektron,Digitone,Trig,Length,Note length/duration,5,,0,127,3,2
+Elektron,Digitone,Trig,Filter Trig,Filter trigger mode,13,,0,127,3,5
+Elektron,Digitone,Trig,LFO Trig,LFO trigger mode,14,,0,127,3,6
+Elektron,Digitone,Trig,Portamento Time,Portamento/glide time,15,,0,127,3,7
+Elektron,Digitone,Trig,Portamento On,Portamento on/off toggle,16,,0,127,3,8
+Elektron,Digitone,Amp,Volume,Track volume level,7,39,0,127,1,38
+Elektron,Digitone,Amp,Drive,Amplifier drive/saturation,9,41,0,127,1,36
+Elektron,Digitone,Amp,Pan,Stereo pan position,10,42,0,127,1,37
+Elektron,Digitone,Amp,Chorus Send,Send level to chorus effect,12,44,0,127,1,41
+Elektron,Digitone,Amp,Delay Send,Send level to delay effect,13,45,0,127,1,40
+Elektron,Digitone,Amp,Reverb Send,Send level to reverb effect,14,46,0,127,1,39
+Elektron,Digitone,FM Synth,Ratio B,FM operator B frequency ratio,16,48,0,127,1,75
+Elektron,Digitone,FM Synth,Harmonics,Harmonic content control,17,49,0,127,1,76
+Elektron,Digitone,FM Synth,Detune,FM operator detuning amount,18,50,0,127,1,77
+Elektron,Digitone,FM Synth,Feedback,FM feedback amount,19,51,0,127,1,78
+Elektron,Digitone,FM Synth,Mix,FM operator mix/balance,20,52,0,127,1,79
+Elektron,Digitone,Filter,Filter Frequency,Filter cutoff frequency,23,55,0,127,1,20
+Elektron,Digitone,Filter,Resonance,Filter resonance/Q factor,24,56,0,127,1,21
+Elektron,Digitone,Filter,Env. Depth,Filter envelope modulation depth,25,,0,127,1,23
+Elektron,Digitone,Filter,Base,Filter envelope base level,26,58,0,127,1,24
+Elektron,Digitone,Filter,Width,Filter envelope width control,27,59,0,127,1,25
+Elektron,Digitone,LFO,Speed LFO1,LFO 1 speed/rate,28,60,0,127,1,48
+Elektron,Digitone,LFO,Depth LFO1,LFO 1 modulation depth,29,61,0,127,1,55
+Elektron,Digitone,LFO,Speed LFO2,LFO 2 speed/rate,30,62,0,127,1,57
+Elektron,Digitone,LFO,Depth LFO2,LFO 2 modulation depth,31,63,0,127,1,64
+Elektron,Digitone,Filter,Env. Delay,Filter envelope delay time,43,,0,127,1,66
+Elektron,Digitone,Filter,Attack Time,Filter envelope attack time,70,,0,127,1,16
+Elektron,Digitone,Filter,Decay Time,Filter envelope decay time,71,,0,127,1,17
+Elektron,Digitone,Filter,Sustain Level,Filter envelope sustain level,72,,0,127,1,18
+Elektron,Digitone,Filter,Release Time,Filter envelope release time,73,,0,127,1,19
+Elektron,Digitone,Filter,Filter Type,Filter type selection,74,,0,127,1,22
+Elektron,Digitone,FM Synth,A Env Attack,FM operator A envelope attack time,75,,0,127,1,80
+Elektron,Digitone,FM Synth,A Env Decay,FM operator A envelope decay time,76,,0,127,1,81
+Elektron,Digitone,FM Synth,A Env End,FM operator A envelope end level,77,,0,127,1,82
+Elektron,Digitone,FM Synth,A Level,FM operator A output level,78,,0,127,1,83
+Elektron,Digitone,FM Synth,B Env Attack,FM operator B envelope attack time,79,,0,127,1,84
+Elektron,Digitone,FM Synth,B Env Decay,FM operator B envelope decay time,80,,0,127,1,85
+Elektron,Digitone,FM Synth,B Env End,FM operator B envelope end level,81,,0,127,1,86
+Elektron,Digitone,FM Synth,B Level,FM operator B output level,82,,0,127,1,87
+Elektron,Digitone,FM Synth,A Delay,FM operator A envelope delay,83,,0,127,1,88
+Elektron,Digitone,FM Synth,A Trig,FM operator A trigger mode,84,,0,127,1,89
+Elektron,Digitone,FM Synth,A Env Reset,FM operator A envelope reset,85,,0,127,1,90
+Elektron,Digitone,FM Synth,B Delay,FM operator B envelope delay,86,,0,127,1,91
+Elektron,Digitone,FM Synth,B Trig,FM operator B trigger mode,87,,0,127,1,92
+Elektron,Digitone,FM Synth,B Env Reset,FM operator B envelope reset,88,,0,127,1,93
+Elektron,Digitone,FM Synth,Phase Reset,FM phase reset control,89,,0,127,1,94
+Elektron,Digitone,FM Synth,Algorithm,FM algorithm selection,90,,0,127,1,72
+Elektron,Digitone,FM Synth,Ratio C,FM operator C frequency ratio,91,,0,127,1,73
+Elektron,Digitone,FM Synth,Ratio A,FM operator A frequency ratio,92,,0,127,1,74
+Elektron,Digitone,Track,Mute,Track mute on/off,94,,0,127,1,101
+Elektron,Digitone,Track,Track Level,Individual track level control,95,,0,127,1,100
+Elektron,Digitone,Amp,Amp Env Reset,Amplifier envelope reset,102,,0,127,1,42
+Elektron,Digitone,Amp,Attack Time,Amplifier envelope attack time,104,,0,127,1,32
+Elektron,Digitone,Amp,Decay Time,Amplifier envelope decay time,105,,0,127,1,33
+Elektron,Digitone,Amp,Sustain Level,Amplifier envelope sustain level,106,,0,127,1,34
+Elektron,Digitone,Amp,Release Time,Amplifier envelope release time,107,,0,127,1,35
+Elektron,Digitone,LFO,Multiplier LFO1,LFO 1 speed multiplier,108,,0,127,1,49
+Elektron,Digitone,LFO,Fade In/Out LFO1,LFO 1 fade in/out time,109,,0,127,1,50
+Elektron,Digitone,LFO,Destination LFO1,LFO 1 modulation destination,110,,0,127,1,51
+Elektron,Digitone,LFO,Waveform LFO1,LFO 1 waveform selection,111,,0,127,1,52
+Elektron,Digitone,LFO,Start Phase LFO1,LFO 1 starting phase position,112,,0,127,1,53
+Elektron,Digitone,LFO,Trig Mode LFO1,LFO 1 trigger mode,113,,0,127,1,54
+Elektron,Digitone,LFO,Multiplier LFO2,LFO 2 speed multiplier,114,,0,127,1,58
+Elektron,Digitone,LFO,Fade In/Out LFO2,LFO 2 fade in/out time,115,,0,127,1,59
+Elektron,Digitone,LFO,Destination LFO2,LFO 2 modulation destination,116,,0,127,1,60
+Elektron,Digitone,LFO,Waveform LFO2,LFO 2 waveform selection,117,,0,127,1,61
+Elektron,Digitone,LFO,Start Phase LFO2,LFO 2 starting phase position,118,,0,127,1,62
+Elektron,Digitone,LFO,Trig Mode LFO2,LFO 2 trigger mode,119,,0,127,1,63

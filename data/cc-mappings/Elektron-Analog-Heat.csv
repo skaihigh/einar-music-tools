@@ -1,0 +1,41 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,nrpn_msb,nrpn_lsb
+Elektron,Analog Heat,Global,Preset Volume,Master preset volume control,7,,0,127,0,7
+Elektron,Analog Heat,Mix,Dry/Wet Mix,Balance between dry and wet signal,8,39,0,127,0,8
+Elektron,Analog Heat,EQ,EQ Low,Low frequency EQ control,9,40,0,127,0,9
+Elektron,Analog Heat,EQ,EQ High,High frequency EQ control,10,41,0,127,0,10
+Elektron,Analog Heat,Mix,Wet Level,Wet signal level control,11,38,0,127,0,11
+Elektron,Analog Heat,Amplifier,Drive,Drive/saturation amount,12,37,0,127,0,12
+Elektron,Analog Heat,Filter,VCF Dirt,Voltage controlled filter dirt/distortion,13,44,0,127,0,13
+Elektron,Analog Heat,Filter,ENV to Filter,Envelope modulation to filter amount,14,,0,127,0,14
+Elektron,Analog Heat,Filter,LFO to Filter,LFO modulation to filter amount,15,45,0,127,0,15
+Elektron,Analog Heat,Envelope,ENV Threshold,Envelope generator trigger threshold,16,46,0,127,0,16
+Elektron,Analog Heat,Envelope,ENV Base,Envelope follower base level,17,,0,127,0,17
+Elektron,Analog Heat,Envelope,ENV Width,Envelope follower width control,18,,0,127,0,18
+Elektron,Analog Heat,Envelope,ENV Mode,Envelope generator/follower mode selection,19,,0,127,0,19
+Elektron,Analog Heat,Envelope,ENV Depth,Envelope modulation depth,20,,0,127,0,20
+Elektron,Analog Heat,Envelope,ENV Depth 2,Envelope modulation depth for destination 2,21,,0,127,0,21
+Elektron,Analog Heat,LFO,LFO Speed,Low frequency oscillator speed,22,,0,127,0,22
+Elektron,Analog Heat,LFO,LFO Multiplier,LFO speed multiplier,23,,0,127,0,23
+Elektron,Analog Heat,LFO,LFO Fade,LFO fade in/out time,24,,0,127,0,24
+Elektron,Analog Heat,LFO,LFO Mode,LFO mode selection (free/trig/hold),25,,0,127,0,25
+Elektron,Analog Heat,LFO,LFO Start Phase,LFO starting phase position,26,,0,127,0,26
+Elektron,Analog Heat,LFO,LFO Depth,LFO modulation depth,27,,0,127,0,27
+Elektron,Analog Heat,LFO,LFO Depth 2,LFO modulation depth for destination 2,28,,0,127,0,28
+Elektron,Analog Heat,Amplifier,Circuit Select,Distortion circuit selection (CB/SA/EN/MD/RC/CD/RF/HG),70,,0,7,0,70
+Elektron,Analog Heat,Filter,VCF Resonance,Voltage controlled filter resonance,71,43,0,127,0,71
+Elektron,Analog Heat,Envelope,ENV Release,Envelope release time,72,,0,127,0,72
+Elektron,Analog Heat,Envelope,ENV Attack,Envelope attack time,73,,0,127,0,73
+Elektron,Analog Heat,Filter,VCF Frequency,Voltage controlled filter cutoff frequency,74,42,0,127,0,74
+Elektron,Analog Heat,Envelope,ENV Destination,Envelope modulation destination routing,75,,0,127,0,75
+Elektron,Analog Heat,Envelope,ENV Destination 2,Envelope modulation destination 2 routing,76,,0,127,0,76
+Elektron,Analog Heat,LFO,LFO Destination,LFO modulation destination routing,77,,0,127,0,77
+Elektron,Analog Heat,LFO,LFO Destination 2,LFO modulation destination 2 routing,78,,0,127,0,78
+Elektron,Analog Heat,Filter,VCF Frequency Pan,Filter frequency panning/stereo control,79,49,0,127,0,79
+Elektron,Analog Heat,Filter,VCF Mode,Voltage controlled filter mode selection,80,,0,127,0,80
+Elektron,Analog Heat,LFO,LFO Waveform,LFO waveform selection,83,,0,127,0,83
+Elektron,Analog Heat,CV,CV A Destination,Control voltage A destination routing,85,,0,127,0,85
+Elektron,Analog Heat,CV,CV A Depth,Control voltage A modulation depth,86,,0,127,0,86
+Elektron,Analog Heat,CV,Expr. A Destination,Expression A destination routing,87,,0,127,0,87
+Elektron,Analog Heat,CV,Expr. A Depth,Expression A modulation depth,88,,0,127,0,88
+Elektron,Analog Heat,CV,CV B Destination,Control voltage B destination routing,89,,0,127,0,89
+Elektron,Analog Heat,CV,CV B Depth,Control voltage B modulation depth,90,,0,127,0,90

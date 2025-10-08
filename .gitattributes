@@ -1,0 +1,49 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# CSV files
+*.csv text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# PDF files (binary)
+*.pdf binary
+
+# Scripts
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Python
+*.py text eol=lf
+
+# JavaScript/JSON
+*.js text eol=lf
+*.json text eol=lf
+
+# YAML
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Documentation
+*.txt text eol=lf
+*.rst text eol=lf
+
+# Images (binary)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
+
+# Archives (binary)
+*.zip binary
+*.tar binary
+*.gz binary
+*.rar binary
+
+# Linguist overrides for better language detection
+*.csv linguist-language=CSV
+*.md linguist-documentation
+data/cc-mappings/*.csv linguist-generated=false
